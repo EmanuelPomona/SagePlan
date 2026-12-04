@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-11T07:56:46.091Z",
+  "generatedAt": "2026-12-04T14:18:26.847Z",
   "catalogYear": "2026-2027",
   "catalog": {
     "path": "/data/catalog.json",
-    "fetchedAt": "2026-11-11T07:56:37.215Z",
-    "courseCount": 3648
+    "fetchedAt": "2026-12-04T14:18:22.667Z",
+    "courseCount": 3666
   },
   "sections": [
     {
       "term": "SP2027",
       "path": "/data/sections-SP2027.json",
-      "fetchedAt": "2026-11-11T07:56:41.542Z",
-      "sectionCount": 2154
+      "fetchedAt": "2026-12-04T14:18:23.947Z",
+      "sectionCount": 2254
     }
   ],
   "offeringHistory": {
     "path": "/data/offering-history.json",
-    "fetchedAt": "2026-11-11T07:56:41.921Z",
-    "courseCount": 1523
+    "fetchedAt": "2026-12-04T14:18:24.472Z",
+    "courseCount": 1561
   },
   "programs": [
     {
