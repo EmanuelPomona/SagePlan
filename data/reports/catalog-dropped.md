@@ -1,8 +1,8 @@
 # Records dropped during catalog ingestion
 
-2886 upstream record(s) -> 2145 course(s).
+2899 upstream record(s) -> 2146 course(s).
 
-- not Active (administrative placeholders and test rows): **578**
+- not Active (administrative placeholders and test rows): **585**
 - refused by the normaliser: **2**
 
 Non-Active records are expected: Coursedog carries Banked and Inactive rows
