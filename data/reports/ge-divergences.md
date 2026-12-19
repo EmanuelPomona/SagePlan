@@ -1,11 +1,11 @@
 # Coursedog vs Registrar — GE attribute divergences
 
-**282** Pomona course(s) disagree between the two sources, across **7** shape(s).
+**283** Pomona course(s) disagree between the two sources, across **7** shape(s).
 **Unclassified: 0** — AC-P09 requires this to be zero.
 Build threshold: fail above 300 total (`PIPELINE_MAX_DIVERGENCES`), or on any unclassified row.
 
 The raw total is not itself a defect. The two sources have always disagreed:
-~282 of ~2061 Pomona courses is the steady state, and a guard that
+~283 of ~2062 Pomona courses is the steady state, and a guard that
 fires on the steady state is not a guard (ADR-016). What matters is that every
 divergence has a shape somebody has reasoned about.
 
@@ -13,7 +13,7 @@ divergence has a shape somebody has reasoned about.
 
 | Shape | Count | More likely right |
 |---|---|---|
-| `area-only-in-registrar` | 139 | Registrar |
+| `area-only-in-registrar` | 140 | Registrar |
 | `missing-from-registrar-export` | 47 | Coursedog |
 | `missing-from-catalog` | 25 | Registrar |
 | `overlay-only-in-coursedog` | 23 | Coursedog |
@@ -41,7 +41,7 @@ divergence has a shape somebody has reasoned about.
 
 ### Registrar assigns a breadth Area the catalog does not
 
-`area-only-in-registrar` — **139** course(s).
+`area-only-in-registrar` — **140** course(s).
 
 **Sample:** `AMST 103 PO` — catalog — · Registrar AREA_3
 
@@ -340,6 +340,7 @@ malformed Course Number in the export.
 | PPA 089 PO | World Class Medical Care | — | AREA_2 | attribute sets differ | |
 | PSYC 131A PO | Psych Disorders with Lab | — | AREA_2 | attribute sets differ | |
 | PSYC 133 PO | Fldwrk in Clinical Psych (CP) | AREA_2, COMMUNITY_PARTNERSHIP | AREA_2 | attribute sets differ | |
+| PSYC 163 PO | Emotion & Motivation with Lab | — | AREA_2 | attribute sets differ | |
 | PSYC 180R PO | Hum Relationships & Development | — | AREA_2 | attribute sets differ | |
 | PSYC 189C PO | Cognition and Concepts | — | AREA_2 | attribute sets differ | |
 | PSYC 189Z PO | Skepticism and Pseudoscience | — | AREA_2, SPEAKING_INTENSIVE | attribute sets differ | |
